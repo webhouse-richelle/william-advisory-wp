@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "elementor-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["c:/Users/riche/Downloads/william-advisory/william-advisory-website-main/emcp-proxy.mjs"],
+      "env": {
+        "WP_URL": "https://syn342.syd4.hostyourservices.net/~williama/",
+        "WP_USERNAME": "admin_3xscwq6j",
+        "WP_APP_PASSWORD": "7Sw3 Dmr2 NRjt 9YjW e8Ja anNo",
+        "MCP_PROTOCOL_VERSION": "2024-11-05",
+        "NODE_TLS_REJECT_UNAUTHORIZED": "0"
+      }
+    }
+  }
+}
